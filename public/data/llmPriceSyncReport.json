@@ -1,13 +1,13 @@
 {
-  "date": "2026-11-19",
+  "date": "2026-12-02",
   "source": "https://github.com/simonw/llm-prices",
   "source_files_checked": 12,
-  "total_models_checked": 197,
+  "total_models_checked": 198,
   "new_models": [
     {
-      "provider": "Google",
-      "model": "gemini-4-neon",
-      "name": "Gemini 4 Neon"
+      "provider": "Amazon",
+      "model": "amazon-ergo",
+      "name": "Amazon Ergo"
     }
   ],
   "changed_models": []
