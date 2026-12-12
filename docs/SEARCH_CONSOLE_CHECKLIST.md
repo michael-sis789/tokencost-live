@@ -1,6 +1,6 @@
 # Search Console Checklist
 
-Date: 2026-12-02
+Date: 2026-12-12
 
 Owner actions:
 

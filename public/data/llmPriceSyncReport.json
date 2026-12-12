@@ -1,13 +1,18 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-12",
   "source": "https://github.com/simonw/llm-prices",
   "source_files_checked": 12,
-  "total_models_checked": 198,
+  "total_models_checked": 200,
   "new_models": [
     {
-      "provider": "Amazon",
-      "model": "amazon-ergo",
-      "name": "Amazon Ergo"
+      "provider": "OpenAI",
+      "model": "gpt-6.3-astra",
+      "name": "GPT-6.3 Astra ≤272k"
+    },
+    {
+      "provider": "OpenAI",
+      "model": "gpt-6.3-astra-272k",
+      "name": "GPT-6.3 Astra >272k"
     }
   ],
   "changed_models": []
