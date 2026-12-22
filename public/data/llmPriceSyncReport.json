@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-22",
   "source": "https://github.com/simonw/llm-prices",
   "source_files_checked": 12,
-  "total_models_checked": 200,
+  "total_models_checked": 202,
   "new_models": [
     {
-      "provider": "OpenAI",
-      "model": "gpt-6.3-astra",
-      "name": "GPT-6.3 Astra ≤272k"
+      "provider": "Anthropic",
+      "model": "claude-sonnet-5-6",
+      "name": "Claude Sonnet 5.6"
     },
     {
-      "provider": "OpenAI",
-      "model": "gpt-6.3-astra-272k",
-      "name": "GPT-6.3 Astra >272k"
+      "provider": "Anthropic",
+      "model": "claude-opus-5-6",
+      "name": "Claude Opus 5.6"
     }
   ],
   "changed_models": []
